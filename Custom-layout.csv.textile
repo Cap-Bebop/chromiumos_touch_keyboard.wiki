@@ -9,7 +9,7 @@ It should be like this: /etc/touch_keyboard/layout.csv.
 (You could also copy and rename your YB1-X9x-pc104.csv or YB1-X9x-pc105.csv and symlink to /etc/touch_keyboard/layout.csv.)
 
 One can simply look up the relevnent keysym (name of the key) and keycode (number of the key) in the Kernel-Source-File to be found at: 
-https://github.com/torvalds/linux/blob/master/include/uapi/linux/input-event-codes.h
+"https://github.com/torvalds/linux/blob/master/include/uapi/linux/input-event-codes.h":https://github.com/torvalds/linux/blob/master/include/uapi/linux/input-event-codes.h
 
 Here is a quick example using the YB1-X9x-pc105.csv layout file.
 The (YB1-X9x-pc104.csv / YB1-X9x-pc105.csv) layout.csv file tells us in the line 1:
